@@ -59,6 +59,12 @@
   "openrouter": "openai/gpt-6.2-sol",
   "listed": "2026-11-17 17:59 UTC"
  },
+ "gpt-6.3-astra": {
+  "date": "2026-12-11",
+  "source": "OpenRouter listing",
+  "openrouter": "openai/gpt-6.3-astra",
+  "listed": "2026-12-11 13:42 UTC"
+ },
  "kimi-k3.1-pro": {
   "date": "2026-10-23",
   "source": "OpenRouter listing",

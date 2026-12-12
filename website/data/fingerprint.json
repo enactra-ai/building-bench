@@ -1,10 +1,11 @@
 {
- "fingerprint": "3f31e8cb927fe3080b08e6a28536ba64c8f9c23adfdc0691b27ecc928e0277e6",
- "snapshot": "2026-11-18",
+ "fingerprint": "e49a4151e1029f190724188c21b947e3fcc30a82c7247cf635eecc2fb02a342f",
+ "snapshot": "2026-12-11",
  "buildings": 12,
- "results": 543,
+ "results": 555,
  "models": [
   "GPT‑6.2 Astra (max)",
+  "GPT‑6.3 Astra (max)",
   "GPT‑6.2 Sol (max)",
   "Claude Fable 5.2 (max)",
   "Claude Opus 5.5 (max)",
@@ -54,6 +55,9 @@
  "incomplete": {
   "gpt-6.2-astra": [
    "name from OpenRouter ('GPT‑6.2 Astra')"
+  ],
+  "gpt-6.3-astra": [
+   "name from OpenRouter ('GPT‑6.3 Astra')"
   ],
   "gpt-6.2-sol": [
    "name from OpenRouter ('GPT‑6.2 Sol')"
@@ -105,6 +109,7 @@
  },
  "dated": {
   "gpt-6.2-astra": "2026-11-17 (OpenRouter listing)",
+  "gpt-6.3-astra": "2026-12-11 (OpenRouter listing)",
   "gpt-6.2-sol": "2026-11-17 (OpenRouter listing)",
   "claude-fable-5-2": "2026-11-09 (OpenRouter listing)",
   "gemini-4-neon": "2026-11-18 (OpenRouter listing)",
