@@ -17,6 +17,12 @@
   "openrouter": "deepseek/deepseek-v4.1-flash-1017",
   "listed": "2026-10-17 08:27 UTC"
  },
+ "deepseek-v4.1-flash-1214": {
+  "date": "2026-12-14",
+  "source": "OpenRouter listing",
+  "openrouter": "deepseek/deepseek-v4.1-flash-1214",
+  "listed": "2026-12-14 12:23 UTC"
+ },
  "gemini-4-carbon": {
   "date": "2026-11-10",
   "source": "OpenRouter listing",
