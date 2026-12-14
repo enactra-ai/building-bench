@@ -572,6 +572,50 @@
    }
   },
   {
+   "label": "deepseek/deepseek-v4.1-flash-1214 (max) \u00b7 Claude Code",
+   "sub": "deepseek",
+   "org": "deepseek",
+   "series": "deepseekdeepseekv41flash1214claudecode",
+   "values": {
+    "overall": 0.8286,
+    "cost": 5.7561385000000005,
+    "cells": 12,
+    "ran": 12,
+    "f": 0.4027,
+    "geometry": 0.8456,
+    "appearance": 0.9414,
+    "silhouette": 0.871,
+    "outline": 0.7067,
+    "plan": 0.8678,
+    "height": 0.9249,
+    "colour": 0.9858,
+    "structure": 0.8821,
+    "materials": 0.9803,
+    "precision": 0.4123,
+    "recall": 0.3965,
+    "triangles": 9747.6667,
+    "turns": 607.5,
+    "minutes": 80.35,
+    "common": 0.8286,
+    "takes": 12,
+    "place": 6
+   },
+   "band": {
+    "overall": 0.0215
+   },
+   "optimal": false,
+   "tags": [
+    {
+     "text": "est. price",
+     "kind": "warn"
+    }
+   ],
+   "facets": {
+    "family": "deepseek",
+    "effort": "max"
+   }
+  },
+  {
    "label": "gemini-4-carbon (high)",
    "sub": "Google",
    "org": "Google",
@@ -954,7 +998,7 @@
     "minutes": 36.81,
     "common": 0.7833,
     "takes": 12,
-    "place": 10
+    "place": 11
    },
    "band": {
     "overall": 0.0184
@@ -1077,7 +1121,7 @@
     "minutes": 21.1,
     "common": 0.7543,
     "takes": 12,
-    "place": 16
+    "place": 17
    },
    "band": {
     "overall": 0.0222
@@ -1121,7 +1165,7 @@
     "minutes": 45.78,
     "common": 0.7533,
     "takes": 12,
-    "place": 17
+    "place": 18
    },
    "band": {
     "overall": 0.019
@@ -1166,7 +1210,7 @@
     "minutes": 92.58,
     "common": 0.7448,
     "takes": 12,
-    "place": 18
+    "place": 19
    },
    "band": {
     "overall": 0.0212
@@ -1206,7 +1250,7 @@
     "minutes": 43.82,
     "common": 0.7388,
     "takes": 12,
-    "place": 18
+    "place": 19
    },
    "band": {
     "overall": 0.0152
@@ -1246,7 +1290,7 @@
     "minutes": 30.24,
     "common": 0.7307,
     "takes": 12,
-    "place": 18
+    "place": 19
    },
    "band": {
     "overall": 0.0312
@@ -1291,7 +1335,7 @@
     "minutes": 114.13,
     "common": 0.7288,
     "takes": 12,
-    "place": 18
+    "place": 19
    },
    "band": {
     "overall": 0.0226
@@ -1335,7 +1379,7 @@
     "minutes": 196.8,
     "common": 0.7159,
     "takes": 12,
-    "place": 20
+    "place": 21
    },
    "band": {
     "overall": 0.0176
@@ -1379,7 +1423,7 @@
     "minutes": 93.28,
     "common": 0.7153,
     "takes": 12,
-    "place": 20
+    "place": 21
    },
    "band": {
     "overall": 0.0141
@@ -1423,7 +1467,7 @@
     "minutes": 55.72,
     "common": 0.7096,
     "takes": 12,
-    "place": 20
+    "place": 21
    },
    "band": {
     "overall": 0.0326
@@ -1466,7 +1510,7 @@
     "minutes": 34.92,
     "common": 0.7026,
     "takes": 12,
-    "place": 22
+    "place": 23
    },
    "band": {
     "overall": 0.016
@@ -1510,7 +1554,7 @@
     "minutes": 19.09,
     "common": 0.698,
     "takes": 12,
-    "place": 22
+    "place": 23
    },
    "band": {
     "overall": 0.0224
@@ -1553,7 +1597,7 @@
     "triangles": 10360.0,
     "minutes": 69.72,
     "takes": 1,
-    "place": 22
+    "place": 23
    },
    "band": {},
    "optimal": false,
@@ -1590,7 +1634,7 @@
     "minutes": 20.75,
     "common": 0.6962,
     "takes": 12,
-    "place": 22
+    "place": 23
    },
    "band": {
     "overall": 0.0218
@@ -1635,7 +1679,7 @@
     "minutes": 53.34,
     "common": 0.695,
     "takes": 12,
-    "place": 22
+    "place": 23
    },
    "band": {
     "overall": 0.0293
@@ -1680,7 +1724,7 @@
     "minutes": 53.03,
     "common": 0.6848,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.0232
@@ -1720,7 +1764,7 @@
     "minutes": 60.05,
     "common": 0.6823,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.024
@@ -1759,7 +1803,7 @@
     "minutes": 80.5,
     "common": 0.6799,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.0309
@@ -1803,7 +1847,7 @@
     "minutes": 77.5,
     "common": 0.679,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.0235
@@ -1847,7 +1891,7 @@
     "minutes": 247.49,
     "common": 0.6734,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.0309
@@ -1891,7 +1935,7 @@
     "minutes": 36.12,
     "common": 0.6714,
     "takes": 12,
-    "place": 26
+    "place": 27
    },
    "band": {
     "overall": 0.0191
@@ -1935,7 +1979,7 @@
     "turns": 51.0,
     "minutes": 8.22,
     "takes": 3,
-    "place": 27
+    "place": 28
    },
    "band": {
     "overall": 0.0314
@@ -1975,7 +2019,7 @@
     "minutes": 62.74,
     "common": 0.6156,
     "takes": 12,
-    "place": 36
+    "place": 37
    },
    "band": {
     "overall": 0.0221
@@ -2014,7 +2058,7 @@
     "minutes": 76.51,
     "common": 0.5693,
     "takes": 12,
-    "place": 39
+    "place": 40
    },
    "band": {
     "overall": 0.036
@@ -2057,7 +2101,7 @@
     "turns": 155.0,
     "minutes": 21.47,
     "takes": 11,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.0185
@@ -2101,7 +2145,7 @@
     "minutes": 114.94,
     "common": 0.5558,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.0578
@@ -2144,7 +2188,7 @@
     "minutes": 39.51,
     "common": 0.5476,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.0607
@@ -2184,7 +2228,7 @@
     "minutes": 60.73,
     "common": 0.5436,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.032
@@ -2224,7 +2268,7 @@
     "minutes": 125.14,
     "common": 0.5403,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.0371
@@ -2267,7 +2311,7 @@
     "minutes": 688.59,
     "common": 0.5197,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.0945
@@ -2310,7 +2354,7 @@
     "triangles": 3588.0,
     "minutes": 16.75,
     "takes": 2,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.1903
@@ -2349,7 +2393,7 @@
     "minutes": 36.13,
     "common": 0.3778,
     "takes": 12,
-    "place": 47
+    "place": 48
    },
    "band": {
     "overall": 0.0272
@@ -2392,7 +2436,7 @@
     "minutes": 427.17,
     "common": 0.3391,
     "takes": 12,
-    "place": 48
+    "place": 49
    },
    "band": {
     "overall": 0.0342
@@ -2435,7 +2479,7 @@
     "minutes": 100.71,
     "common": 0.3302,
     "takes": 12,
-    "place": 48
+    "place": 49
    },
    "band": {
     "overall": 0.0919
@@ -2474,7 +2518,7 @@
     "minutes": 10.85,
     "common": 0.2668,
     "takes": 12,
-    "place": 49
+    "place": 50
    },
    "band": {
     "overall": 0.0509
@@ -2513,7 +2557,7 @@
     "minutes": 4.31,
     "common": 0.2581,
     "takes": 12,
-    "place": 49
+    "place": 50
    },
    "band": {
     "overall": 0.0493
@@ -2888,6 +2932,50 @@
    }
   },
   {
+   "label": "deepseek/deepseek-v4.1-flash-1214 (max) \u00b7 Claude Code",
+   "sub": "deepseek",
+   "org": "deepseek",
+   "series": "deepseekdeepseekv41flash1214claudecode",
+   "values": {
+    "overall": 0.8286,
+    "cost": 5.7561385000000005,
+    "cells": 12,
+    "ran": 12,
+    "f": 0.4027,
+    "geometry": 0.8456,
+    "appearance": 0.9414,
+    "silhouette": 0.871,
+    "outline": 0.7067,
+    "plan": 0.8678,
+    "height": 0.9249,
+    "colour": 0.9858,
+    "structure": 0.8821,
+    "materials": 0.9803,
+    "precision": 0.4123,
+    "recall": 0.3965,
+    "triangles": 9747.6667,
+    "turns": 607.5,
+    "minutes": 80.35,
+    "common": 0.8286,
+    "takes": 12,
+    "place": 6
+   },
+   "band": {
+    "overall": 0.0215
+   },
+   "optimal": false,
+   "tags": [
+    {
+     "text": "est. price",
+     "kind": "warn"
+    }
+   ],
+   "facets": {
+    "family": "deepseek",
+    "effort": "max"
+   }
+  },
+  {
    "label": "gemini-4-carbon (high)",
    "sub": "Google",
    "org": "Google",
@@ -3270,7 +3358,7 @@
     "minutes": 36.81,
     "common": 0.7833,
     "takes": 12,
-    "place": 10
+    "place": 11
    },
    "band": {
     "overall": 0.0184
@@ -3354,7 +3442,7 @@
     "minutes": 21.1,
     "common": 0.7543,
     "takes": 12,
-    "place": 16
+    "place": 17
    },
    "band": {
     "overall": 0.0222
@@ -3398,7 +3486,7 @@
     "minutes": 45.78,
     "common": 0.7533,
     "takes": 12,
-    "place": 17
+    "place": 18
    },
    "band": {
     "overall": 0.019
@@ -3443,7 +3531,7 @@
     "minutes": 92.58,
     "common": 0.7448,
     "takes": 12,
-    "place": 18
+    "place": 19
    },
    "band": {
     "overall": 0.0212
@@ -3483,7 +3571,7 @@
     "minutes": 43.82,
     "common": 0.7388,
     "takes": 12,
-    "place": 18
+    "place": 19
    },
    "band": {
     "overall": 0.0152
@@ -3523,7 +3611,7 @@
     "minutes": 30.24,
     "common": 0.7307,
     "takes": 12,
-    "place": 18
+    "place": 19
    },
    "band": {
     "overall": 0.0312
@@ -3568,7 +3656,7 @@
     "minutes": 114.13,
     "common": 0.7288,
     "takes": 12,
-    "place": 18
+    "place": 19
    },
    "band": {
     "overall": 0.0226
@@ -3612,7 +3700,7 @@
     "minutes": 196.8,
     "common": 0.7159,
     "takes": 12,
-    "place": 20
+    "place": 21
    },
    "band": {
     "overall": 0.0176
@@ -3656,7 +3744,7 @@
     "minutes": 93.28,
     "common": 0.7153,
     "takes": 12,
-    "place": 20
+    "place": 21
    },
    "band": {
     "overall": 0.0141
@@ -3700,7 +3788,7 @@
     "minutes": 55.72,
     "common": 0.7096,
     "takes": 12,
-    "place": 20
+    "place": 21
    },
    "band": {
     "overall": 0.0326
@@ -3743,7 +3831,7 @@
     "minutes": 34.92,
     "common": 0.7026,
     "takes": 12,
-    "place": 22
+    "place": 23
    },
    "band": {
     "overall": 0.016
@@ -3787,7 +3875,7 @@
     "minutes": 19.09,
     "common": 0.698,
     "takes": 12,
-    "place": 22
+    "place": 23
    },
    "band": {
     "overall": 0.0224
@@ -3831,7 +3919,7 @@
     "minutes": 20.75,
     "common": 0.6962,
     "takes": 12,
-    "place": 22
+    "place": 23
    },
    "band": {
     "overall": 0.0218
@@ -3876,7 +3964,7 @@
     "minutes": 53.34,
     "common": 0.695,
     "takes": 12,
-    "place": 22
+    "place": 23
    },
    "band": {
     "overall": 0.0293
@@ -3921,7 +4009,7 @@
     "minutes": 53.03,
     "common": 0.6848,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.0232
@@ -3961,7 +4049,7 @@
     "minutes": 60.05,
     "common": 0.6823,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.024
@@ -4000,7 +4088,7 @@
     "minutes": 80.5,
     "common": 0.6799,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.0309
@@ -4044,7 +4132,7 @@
     "minutes": 77.5,
     "common": 0.679,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.0235
@@ -4088,7 +4176,7 @@
     "minutes": 247.49,
     "common": 0.6734,
     "takes": 12,
-    "place": 25
+    "place": 26
    },
    "band": {
     "overall": 0.0309
@@ -4132,7 +4220,7 @@
     "minutes": 36.12,
     "common": 0.6714,
     "takes": 12,
-    "place": 26
+    "place": 27
    },
    "band": {
     "overall": 0.0191
@@ -4177,7 +4265,7 @@
     "minutes": 62.74,
     "common": 0.6156,
     "takes": 12,
-    "place": 36
+    "place": 37
    },
    "band": {
     "overall": 0.0221
@@ -4216,7 +4304,7 @@
     "minutes": 76.51,
     "common": 0.5693,
     "takes": 12,
-    "place": 39
+    "place": 40
    },
    "band": {
     "overall": 0.036
@@ -4260,7 +4348,7 @@
     "minutes": 114.94,
     "common": 0.5558,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.0578
@@ -4303,7 +4391,7 @@
     "minutes": 39.51,
     "common": 0.5476,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.0607
@@ -4343,7 +4431,7 @@
     "minutes": 60.73,
     "common": 0.5436,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.032
@@ -4383,7 +4471,7 @@
     "minutes": 125.14,
     "common": 0.5403,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.0371
@@ -4426,7 +4514,7 @@
     "minutes": 688.59,
     "common": 0.5197,
     "takes": 12,
-    "place": 40
+    "place": 41
    },
    "band": {
     "overall": 0.0945
@@ -4470,7 +4558,7 @@
     "minutes": 36.13,
     "common": 0.3778,
     "takes": 12,
-    "place": 47
+    "place": 48
    },
    "band": {
     "overall": 0.0272
@@ -4513,7 +4601,7 @@
     "minutes": 427.17,
     "common": 0.3391,
     "takes": 12,
-    "place": 48
+    "place": 49
    },
    "band": {
     "overall": 0.0342
@@ -4556,7 +4644,7 @@
     "minutes": 100.71,
     "common": 0.3302,
     "takes": 12,
-    "place": 48
+    "place": 49
    },
    "band": {
     "overall": 0.0919
@@ -4595,7 +4683,7 @@
     "minutes": 10.85,
     "common": 0.2668,
     "takes": 12,
-    "place": 49
+    "place": 50
    },
    "band": {
     "overall": 0.0509
@@ -4634,7 +4722,7 @@
     "minutes": 4.31,
     "common": 0.2581,
     "takes": 12,
-    "place": 49
+    "place": 50
    },
    "band": {
     "overall": 0.0493

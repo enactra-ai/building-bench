@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-11",
+ "snapshot": "2026-12-14",
  "sameSet": [
   "allegiant_stadium",
   "aon_center_chicago",
@@ -13,8 +13,8 @@
   "twa_flight_center",
   "udvar_hazy"
  ],
- "runsScored": 2491,
- "modelsRanked": 74,
+ "runsScored": 2503,
+ "modelsRanked": 75,
  "rig": {
   "schema": "city_bench.building_light/1",
   "sun_azimuth_deg": 135.0,
@@ -42,8 +42,8 @@
   "reach_m": 400.0
  },
  "cleanBoard": {
-  "runsScored": 831,
-  "modelsRanked": 54,
+  "runsScored": 843,
+  "modelsRanked": 55,
   "buildings": 12,
   "rows": {
    "gpt62astramax": {
@@ -131,6 +131,17 @@
     "appearance": 0.8817,
     "cost": 8.272925,
     "minutes": 46.43,
+    "cells": 12,
+    "place": 6
+   },
+   "deepseekdeepseekv41flash1214claudecode": {
+    "label": "deepseek/deepseek-v4.1-flash-1214 (max) \u00b7 Claude Code",
+    "overall": 0.8286,
+    "f": 0.4027,
+    "geometry": 0.8456,
+    "appearance": 0.9414,
+    "cost": 5.7561385000000005,
+    "minutes": 80.35,
     "cells": 12,
     "place": 6
    },
@@ -231,7 +242,7 @@
     "cost": 11.422699999999999,
     "minutes": 36.81,
     "cells": 12,
-    "place": 10
+    "place": 11
    },
    "fable": {
     "label": "claude-fable-5 (high)",
@@ -264,7 +275,7 @@
     "cost": 2.9215,
     "minutes": 21.1,
     "cells": 12,
-    "place": 16
+    "place": 17
    },
    "gemini4hydrogenxhigh": {
     "label": "gemini-4-hydrogen (xhigh)",
@@ -275,7 +286,7 @@
     "cost": 6.72015,
     "minutes": 45.78,
     "cells": 12,
-    "place": 17
+    "place": 18
    },
    "opusmax": {
     "label": "claude-opus-5 (max)",
@@ -286,7 +297,7 @@
     "cost": 46.3759445,
     "minutes": 92.58,
     "cells": 12,
-    "place": 18
+    "place": 19
    },
    "gpt56solmax": {
     "label": "gpt-5.6-sol (max)",
@@ -297,7 +308,7 @@
     "cost": 7.5439884,
     "minutes": 43.82,
     "cells": 12,
-    "place": 18
+    "place": 19
    },
    "unionalphaclaudecode": {
     "label": "stealth/union-alpha (max) \u00b7 Claude Code",
@@ -308,7 +319,7 @@
     "cost": 3.7573204999999996,
     "minutes": 30.24,
     "cells": 12,
-    "place": 18
+    "place": 19
    },
    "deepseekv41flashclaudecode": {
     "label": "deepseek/deepseek-v4.1-flash:wafer (max) \u00b7 Claude Code",
@@ -319,7 +330,7 @@
     "cost": 2.3317245,
     "minutes": 114.13,
     "cells": 12,
-    "place": 18
+    "place": 19
    },
    "zaiglm53flashxlegalclaudecode": {
     "label": "z-ai/glm-5.3-flashx-legal (max) \u00b7 Claude Code",
@@ -330,7 +341,7 @@
     "cost": 6.7276555,
     "minutes": 196.8,
     "cells": 12,
-    "place": 20
+    "place": 21
    },
    "tencenthy4claudecode": {
     "label": "tencent-hy4-claude-code (max) \u00b7 Claude Code",
@@ -341,7 +352,7 @@
     "cost": 1.3979865,
     "minutes": 93.28,
     "cells": 12,
-    "place": 20
+    "place": 21
    },
    "qwenqwen4maxclaudecode": {
     "label": "qwen/qwen4 (max) \u00b7 Claude Code",
@@ -352,7 +363,7 @@
     "cost": 2.3991025,
     "minutes": 55.72,
     "cells": 12,
-    "place": 20
+    "place": 21
    },
    "musewonder10max": {
     "label": "muse-wonder-1.0 (max)",
@@ -363,7 +374,7 @@
     "cost": 7.718234,
     "minutes": 34.92,
     "cells": 12,
-    "place": 22
+    "place": 23
    },
    "gpt6solultra": {
     "label": "gpt-6-sol (ultra)",
@@ -374,7 +385,7 @@
     "cost": 1.9185364999999999,
     "minutes": 19.09,
     "cells": 12,
-    "place": 22
+    "place": 23
    },
    "deepseekv41flash": {
     "label": "deepseek/deepseek-v4.1-flash:wafer",
@@ -385,7 +396,7 @@
     "cost": null,
     "minutes": 69.72,
     "cells": 1,
-    "place": 22
+    "place": 23
    },
    "gpt6solmax": {
     "label": "gpt-6-sol (max)",
@@ -396,7 +407,7 @@
     "cost": 1.8870635,
     "minutes": 20.75,
     "cells": 12,
-    "place": 22
+    "place": 23
    },
    "grok46xhigh": {
     "label": "grok-4.6 (xhigh)",
@@ -407,7 +418,7 @@
     "cost": 10.59285,
     "minutes": 53.34,
     "cells": 12,
-    "place": 22
+    "place": 23
    },
    "gpt56terramax": {
     "label": "gpt-5.6-terra (max)",
@@ -418,7 +429,7 @@
     "cost": 4.2589282,
     "minutes": 53.03,
     "cells": 12,
-    "place": 25
+    "place": 26
    },
    "musespark13max": {
     "label": "muse-spark-1.3 (max)",
@@ -429,7 +440,7 @@
     "cost": 5.8897540500000005,
     "minutes": 60.05,
     "cells": 12,
-    "place": 25
+    "place": 26
    },
    "zaiglm53flashxclaudecode": {
     "label": "z-ai/glm-5.3-flashx (max) \u00b7 Claude Code",
@@ -440,7 +451,7 @@
     "cost": 2.325387,
     "minutes": 80.5,
     "cells": 12,
-    "place": 25
+    "place": 26
    },
    "fireworksember1claudecode": {
     "label": "fireworks/ember-1 (max) \u00b7 Claude Code",
@@ -451,7 +462,7 @@
     "cost": 9.444563500000001,
     "minutes": 77.5,
     "cells": 12,
-    "place": 25
+    "place": 26
    },
    "swe2maxdevin": {
     "label": "cognition/swe-2 (max)",
@@ -462,7 +473,7 @@
     "cost": 0.0,
     "minutes": 247.49,
     "cells": 12,
-    "place": 25
+    "place": 26
    },
    "claudehaiku55max": {
     "label": "claude-haiku-5-5 (max)",
@@ -473,7 +484,7 @@
     "cost": 1.3368134999999999,
     "minutes": 36.12,
     "cells": 12,
-    "place": 26
+    "place": 27
    },
    "fablelow": {
     "label": "claude-fable-5 (low)",
@@ -484,7 +495,7 @@
     "cost": 4.949040000000001,
     "minutes": 8.22,
     "cells": 3,
-    "place": 27
+    "place": 28
    },
    "gpt56lunamax": {
     "label": "gpt-5.6-luna (max)",
@@ -495,7 +506,7 @@
     "cost": 0.45029904,
     "minutes": 62.74,
     "cells": 12,
-    "place": 36
+    "place": 37
    },
    "metamusesparkopenclaudecode": {
     "label": "meta/muse-spark-open (max) \u00b7 Claude Code",
@@ -506,7 +517,7 @@
     "cost": 8.586422,
     "minutes": 76.51,
     "cells": 12,
-    "place": 39
+    "place": 40
    },
    "stealthcroutonalphaclaudecode": {
     "label": "stealth/crouton-alpha (max) \u00b7 Claude Code",
@@ -517,7 +528,7 @@
     "cost": 0.0,
     "minutes": 21.47,
     "cells": 11,
-    "place": 40
+    "place": 41
    },
    "stealthspacebunnyalphaclaudecode": {
     "label": "stealth/space-bunny-alpha (max) \u00b7 Claude Code",
@@ -528,7 +539,7 @@
     "cost": 0.0,
     "minutes": 114.94,
     "cells": 12,
-    "place": 40
+    "place": 41
    },
    "gemini38flash": {
     "label": "gemini-3.8-flash (high)",
@@ -539,7 +550,7 @@
     "cost": 3.330324675,
     "minutes": 39.51,
     "cells": 12,
-    "place": 40
+    "place": 41
    },
    "sonnetmax": {
     "label": "claude-sonnet-5 (max)",
@@ -550,7 +561,7 @@
     "cost": 15.032763100000004,
     "minutes": 60.73,
     "cells": 12,
-    "place": 40
+    "place": 41
    },
    "kimik3max": {
     "label": "kimi-k3 (thinking)",
@@ -561,7 +572,7 @@
     "cost": 5.844977500000001,
     "minutes": 125.14,
     "cells": 12,
-    "place": 40
+    "place": 41
    },
    "mistralaimistrallarge40claudecode": {
     "label": "mistralai/mistral-large-4-0 (max) \u00b7 Claude Code",
@@ -572,7 +583,7 @@
     "cost": 33.208745,
     "minutes": 688.59,
     "cells": 12,
-    "place": 40
+    "place": 41
    },
    "gemini": {
     "label": "gemini-3.1-pro (high)",
@@ -583,7 +594,7 @@
     "cost": 1.5500243999999999,
     "minutes": 16.75,
     "cells": 2,
-    "place": 40
+    "place": 41
    },
    "nvidianemotron35supervlfreeclaudecode": {
     "label": "nvidia/nemotron-3.5-super-vl (max) \u00b7 Claude Code",
@@ -594,7 +605,7 @@
     "cost": 0.7568904999999999,
     "minutes": 36.13,
     "cells": 12,
-    "place": 47
+    "place": 48
    },
    "step5previewclaudecode": {
     "label": "step-5-preview (max) \u00b7 Claude Code",
@@ -605,7 +616,7 @@
     "cost": 16.58585,
     "minutes": 427.17,
     "cells": 12,
-    "place": 48
+    "place": 49
    },
    "glm53flashmax": {
     "label": "glm-5.3-flash (max)",
@@ -616,7 +627,7 @@
     "cost": 0.21804560249999994,
     "minutes": 100.71,
     "cells": 12,
-    "place": 48
+    "place": 49
    },
    "haiku": {
     "label": "claude-haiku-4-5",
@@ -627,7 +638,7 @@
     "cost": 0.5243465500000001,
     "minutes": 10.85,
     "cells": 12,
-    "place": 49
+    "place": 50
    },
    "inklingfreeclaudecode": {
     "label": "thinkingmachines/inkling:free \u00b7 Claude Code",
@@ -638,7 +649,7 @@
     "cost": 0.0,
     "minutes": 4.31,
     "cells": 12,
-    "place": 49
+    "place": 50
    }
   }
  },
