@@ -6016,6 +6016,26 @@
 },
 {
 "site": "helsinki_122886734_enhanced_v1",
+"series": "claudeopus56max",
+"run": "helsinki_122886734_enhanced_v1-blind-claude-opus-5-6-max-20261221T202343",
+"overall": 0.92,
+"surface_f": 0.89,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/helsinki_122886734_enhanced_v1-blind-claude-opus-5-6-max-20261221T202343/submission/building.glb",
+"page": null,
+"cost": 22.28,
+"turns": 340.0,
+"nruns": 1,
+"allruns": [
+0.92
+],
+"ran": "2026-12-21",
+"minutes": 89.08
+},
+{
+"site": "helsinki_122886734_enhanced_v1",
 "series": "deepseekdeepseekv41flash1214claudecode",
 "run": "helsinki_122886734_enhanced_v1-blind-deepseek-deepseek-v4.1-flash-1214-claude-code-20261214T144151",
 "overall": 0.878,
@@ -7053,6 +7073,26 @@
 },
 {
 "site": "helsinki_122954081_enhanced_v1",
+"series": "claudeopus56max",
+"run": "helsinki_122954081_enhanced_v1-blind-claude-opus-5-6-max-20261222T091101",
+"overall": 0.918,
+"surface_f": 0.928,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/helsinki_122954081_enhanced_v1-blind-claude-opus-5-6-max-20261222T091101/submission/building.glb",
+"page": null,
+"cost": 169.91,
+"turns": 2746.0,
+"nruns": 1,
+"allruns": [
+0.918
+],
+"ran": "2026-12-22",
+"minutes": 1200.02
+},
+{
+"site": "helsinki_122954081_enhanced_v1",
 "series": "deepseekdeepseekv41flash1214claudecode",
 "run": "helsinki_122954081_enhanced_v1-blind-deepseek-deepseek-v4.1-flash-1214-claude-code-20261214T144151",
 "overall": 0.876,
@@ -8066,6 +8106,26 @@
 ],
 "ran": "2026-09-04",
 "minutes": 36.57
+},
+{
+"site": "helsinki_123901485_enhanced_v1",
+"series": "claudeopus56max",
+"run": "helsinki_123901485_enhanced_v1-blind-claude-opus-5-6-max-20261221T202343",
+"overall": 0.928,
+"surface_f": 0.939,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/helsinki_123901485_enhanced_v1-blind-claude-opus-5-6-max-20261221T202343/submission/building.glb",
+"page": null,
+"cost": 106.74,
+"turns": 1887.0,
+"nruns": 1,
+"allruns": [
+0.928
+],
+"ran": "2026-12-21",
+"minutes": 765.57
 },
 {
 "site": "helsinki_123901485_enhanced_v1",
@@ -9127,6 +9187,26 @@
 },
 {
 "site": "helsinki_8033120_enhanced_v1",
+"series": "claudeopus56max",
+"run": "helsinki_8033120_enhanced_v1-blind-claude-opus-5-6-max-20261221T215410",
+"overall": 0.89,
+"surface_f": 0.929,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/helsinki_8033120_enhanced_v1-blind-claude-opus-5-6-max-20261221T215410/submission/building.glb",
+"page": null,
+"cost": 148.44,
+"turns": 2511.0,
+"nruns": 1,
+"allruns": [
+0.89
+],
+"ran": "2026-12-21",
+"minutes": 1200.03
+},
+{
+"site": "helsinki_8033120_enhanced_v1",
 "series": "deepseekdeepseekv41flash1214claudecode",
 "run": "helsinki_8033120_enhanced_v1-blind-deepseek-deepseek-v4.1-flash-1214-claude-code-20261214T144151",
 "overall": 0.723,
@@ -10120,6 +10200,26 @@
 ],
 "ran": "2026-09-04",
 "minutes": 29.67
+},
+{
+"site": "helsinki_cathedral_enhanced_v1",
+"series": "claudeopus56max",
+"run": "helsinki_cathedral_enhanced_v1-blind-claude-opus-5-6-max-20261222T064649",
+"overall": 0.925,
+"surface_f": 0.876,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/helsinki_cathedral_enhanced_v1-blind-claude-opus-5-6-max-20261222T064649/submission/building.glb",
+"page": null,
+"cost": 141.06,
+"turns": 2039.0,
+"nruns": 1,
+"allruns": [
+0.925
+],
+"ran": "2026-12-22",
+"minutes": 723.63
 },
 {
 "site": "helsinki_cathedral_enhanced_v1",
@@ -11182,6 +11282,26 @@
 },
 {
 "site": "melbourne_155809136_enhanced_v1",
+"series": "claudeopus56max",
+"run": "melbourne_155809136_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522",
+"overall": 0.965,
+"surface_f": 0.972,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/melbourne_155809136_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522/submission/building.glb",
+"page": null,
+"cost": 23.78,
+"turns": 428.0,
+"nruns": 1,
+"allruns": [
+0.965
+],
+"ran": "2026-12-22",
+"minutes": 86.75
+},
+{
+"site": "melbourne_155809136_enhanced_v1",
 "series": "deepseekdeepseekv41flash1214claudecode",
 "run": "melbourne_155809136_enhanced_v1-blind-deepseek-deepseek-v4.1-flash-1214-claude-code-20261214T144151",
 "overall": 0.86,
@@ -12196,6 +12316,26 @@
 ],
 "ran": "2026-09-04",
 "minutes": 33.8
+},
+{
+"site": "melbourne_22820458_enhanced_v1",
+"series": "claudeopus56max",
+"run": "melbourne_22820458_enhanced_v1-blind-claude-opus-5-6-max-20261222T093404",
+"overall": 0.94,
+"surface_f": 0.96,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/melbourne_22820458_enhanced_v1-blind-claude-opus-5-6-max-20261222T093404/submission/building.glb",
+"page": null,
+"cost": 163.89,
+"turns": 2434.0,
+"nruns": 1,
+"allruns": [
+0.94
+],
+"ran": "2026-12-22",
+"minutes": 822.77
 },
 {
 "site": "melbourne_22820458_enhanced_v1",
@@ -13233,6 +13373,26 @@
 ],
 "ran": "2026-09-04",
 "minutes": 32.13
+},
+{
+"site": "melbourne_25422768_enhanced_v1",
+"series": "claudeopus56max",
+"run": "melbourne_25422768_enhanced_v1-blind-claude-opus-5-6-max-20261222T180333",
+"overall": 0.842,
+"surface_f": 0.859,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/melbourne_25422768_enhanced_v1-blind-claude-opus-5-6-max-20261222T180333/submission/building.glb",
+"page": null,
+"cost": 222.36,
+"turns": 3771.0,
+"nruns": 1,
+"allruns": [
+0.842
+],
+"ran": "2026-12-22",
+"minutes": 1200.18
 },
 {
 "site": "melbourne_25422768_enhanced_v1",
@@ -14294,6 +14454,26 @@
 },
 {
 "site": "melbourne_296368687_enhanced_v1",
+"series": "claudeopus56max",
+"run": "melbourne_296368687_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522",
+"overall": 0.871,
+"surface_f": 0.804,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/melbourne_296368687_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522/submission/building.glb",
+"page": null,
+"cost": 20.04,
+"turns": 289.0,
+"nruns": 1,
+"allruns": [
+0.871
+],
+"ran": "2026-12-22",
+"minutes": 85.67
+},
+{
+"site": "melbourne_296368687_enhanced_v1",
 "series": "deepseekdeepseekv41flash1214claudecode",
 "run": "melbourne_296368687_enhanced_v1-blind-deepseek-deepseek-v4.1-flash-1214-claude-code-20261214T144151",
 "overall": 0.702,
@@ -15329,6 +15509,26 @@
 ],
 "ran": "2026-09-04",
 "minutes": 36.55
+},
+{
+"site": "melbourne_33106429_enhanced_v1",
+"series": "claudeopus56max",
+"run": "melbourne_33106429_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522",
+"overall": 0.812,
+"surface_f": 0.343,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/melbourne_33106429_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522/submission/building.glb",
+"page": null,
+"cost": 93.88,
+"turns": 1798.0,
+"nruns": 1,
+"allruns": [
+0.812
+],
+"ran": "2026-12-22",
+"minutes": 662.92
 },
 {
 "site": "melbourne_33106429_enhanced_v1",
@@ -16368,6 +16568,26 @@
 },
 {
 "site": "melbourne_45461060_enhanced_v1",
+"series": "claudeopus56max",
+"run": "melbourne_45461060_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522",
+"overall": 0.934,
+"surface_f": 0.922,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/melbourne_45461060_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522/submission/building.glb",
+"page": null,
+"cost": 81.08,
+"turns": 1359.0,
+"nruns": 1,
+"allruns": [
+0.934
+],
+"ran": "2026-12-22",
+"minutes": 417.23
+},
+{
+"site": "melbourne_45461060_enhanced_v1",
 "series": "deepseekdeepseekv41flash1214claudecode",
 "run": "melbourne_45461060_enhanced_v1-blind-deepseek-deepseek-v4.1-flash-1214-claude-code-20261214T144151",
 "overall": 0.903,
@@ -17402,6 +17622,26 @@
 ],
 "ran": "2026-09-05",
 "minutes": 53.95
+},
+{
+"site": "melbourne_4817059_enhanced_v1",
+"series": "claudeopus56max",
+"run": "melbourne_4817059_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522",
+"overall": 0.962,
+"surface_f": 0.982,
+"chamfer_m": null,
+"height_m": null,
+"triangles": null,
+"glb": "../bench-runs/melbourne_4817059_enhanced_v1-blind-claude-opus-5-6-max-20261222T092522/submission/building.glb",
+"page": null,
+"cost": 62.43,
+"turns": 1041.0,
+"nruns": 1,
+"allruns": [
+0.962
+],
+"ran": "2026-12-22",
+"minutes": 264.85
 },
 {
 "site": "melbourne_4817059_enhanced_v1",

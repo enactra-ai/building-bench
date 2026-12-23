@@ -5,6 +5,12 @@
   "openrouter": "anthropic/claude-fable-5.2",
   "listed": "2026-11-09 19:49 UTC"
  },
+ "claude-opus-5-6": {
+  "date": "2026-12-21",
+  "source": "OpenRouter listing",
+  "openrouter": "anthropic/claude-opus-5.6",
+  "listed": "2026-12-21 18:22 UTC"
+ },
  "crouton-alpha": {
   "date": "2026-11-02",
   "source": "OpenRouter listing",

@@ -1,9 +1,10 @@
 {
- "fingerprint": "da66ca1b0d80a34b5ef93a965fd29da2111b585d0d3c05b284b916e57f50eec0",
- "snapshot": "2026-12-14",
+ "fingerprint": "e34696bdad5ef8d3f0039784a2f2d2d094c197789e4bab74161a9620501843da",
+ "snapshot": "2026-12-22",
  "buildings": 12,
- "results": 567,
+ "results": 579,
  "models": [
+  "Claude Opus 5.6 (max)",
   "GPT‑6.2 Astra (max)",
   "GPT‑6.3 Astra (max)",
   "GPT‑6.2 Sol (max)",
@@ -54,6 +55,9 @@
   "Inkling"
  ],
  "incomplete": {
+  "claude-opus-5-6": [
+   "name from OpenRouter ('Claude Opus 5.6')"
+  ],
   "gpt-6.2-astra": [
    "name from OpenRouter ('GPT‑6.2 Astra')"
   ],
@@ -112,6 +116,7 @@
   ]
  },
  "dated": {
+  "claude-opus-5-6": "2026-12-21 (OpenRouter listing)",
   "gpt-6.2-astra": "2026-11-17 (OpenRouter listing)",
   "gpt-6.3-astra": "2026-12-11 (OpenRouter listing)",
   "gpt-6.2-sol": "2026-11-17 (OpenRouter listing)",
